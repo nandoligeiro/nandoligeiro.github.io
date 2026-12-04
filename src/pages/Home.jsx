@@ -24,6 +24,7 @@ const projects = [
 const thesisSteps = ['experience', 'memory', 'retrieval', 'session', 'execution', 'evaluation', 'learned experience']
 
 const talks = [
+  { eyebrow: 'DOMAIN-DRIVEN DESIGN · STRATEGIC ARCHITECTURE', title: 'DDD: o negócio como fundamento da arquitetura', description: 'Do domínio aos modelos, times, dados, microsserviços e agentes de IA. Palestra vertical em 28 slides.', href: '/slides/ddd-business-first/' },
   { eyebrow: 'DISTRIBUTED SYSTEMS · ARCHITECTURE', title: 'Filas: o segredo dos sistemas que escalam?', description: 'Escalabilidade, Lei de Little, resiliência e o custo arquitetural da comunicação assíncrona.', href: '/slides/queues-at-scale/' },
   { eyebrow: 'DISCOVERY · SPEC-DRIVEN ENGINEERING', title: 'Spec Kit: Discovery & Delivery', description: 'Da avaliação de ideias à entrega: assess, decision gates e workflows na versão 1.4.0.', href: '/slides/speckit-discovery/' },
   { eyebrow: 'ENGINEERING RESPONSIBILITY', title: 'Engenharia além do código', description: 'Repertório, dívida cognitiva, intenção e responsabilidade humana na era da IA.', href: '/slides/engineering-beyond-code/' },
