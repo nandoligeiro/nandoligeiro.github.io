@@ -75,3 +75,9 @@ Combine uma revisão de mudanças críticas, orçamento para redução de dívid
 ## 18 — O ativo é a capacidade de mudar.
 
 Feche com a pergunta: a próxima mudança será mais fácil porque entregamos esta? Convide a equipe a escolher uma regra ou fluxo crítico e aplicar o diagnóstico. O material de origem não foi republicado.
+
+## 19 — Obrigado
+
+Agradeça ao público e reconheça Elemar Júnior (Exímia) como inspiração para a discussão das três dívidas.
+
+Referência: [Vídeo original de Elemar Júnior](https://youtu.be/SPi0nURh0jw?is=8vxFTmpsvkCT5Ane).
