@@ -1,0 +1,24 @@
+.jam-showcase{background:#10141c;color:#f3f5f9;padding:clamp(3rem,7vw,7rem) clamp(1.25rem,6vw,7rem);scroll-margin-top:72px}
+.jam-intro{max-width:960px;margin-bottom:3.5rem}
+.jam-eyebrow{font:500 .7rem var(--mono,monospace);letter-spacing:.09em;color:#b0bccc;line-height:1.6}
+.jam-intro h1{font-size:clamp(2.7rem,7vw,6.5rem);letter-spacing:-.065em;line-height:1.02;margin:1.3rem 0;color:#f3f5f9}
+.jam-intro h1 em{font-style:normal;color:#c7f36b}
+.jam-lead{max-width:740px;color:#c5cedb;font-size:clamp(1rem,1.5vw,1.25rem)}
+.jam-actions,.jam-links,.jam-tags{display:flex;flex-wrap:wrap;gap:.7rem}
+.jam-actions{margin-top:1.8rem}
+.jam-actions a,.jam-links a{padding:.7rem 1rem;border:1px solid #526176;border-radius:8px;font:500 .75rem var(--mono,monospace);color:#f3f5f9}
+.jam-actions a:first-child{background:#c7f36b;color:#10141c;border-color:#c7f36b}
+.jam-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;scroll-margin-top:90px}
+.jam-product{--jam-accent:#8dbbff;display:flex;flex-direction:column;gap:1rem;background:#19212e;border:1px solid #364355;border-radius:16px;padding:clamp(1.1rem,2vw,2rem);min-width:0;scroll-margin-top:90px}
+.jam-product:nth-child(2){--jam-accent:#c4a8ff}
+.jam-product:nth-child(3){--jam-accent:#73e4bc}
+.jam-product-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem;color:#c5cedb;font:.7rem var(--mono,monospace)}
+.jam-mark{display:grid;place-items:center;width:52px;height:52px;border:1px solid currentColor;border-radius:12px;color:var(--jam-accent);font:500 1.3rem var(--mono,monospace)}
+.jam-product h2{font-size:clamp(1.8rem,3vw,2.8rem);letter-spacing:-.045em;color:var(--jam-accent)}
+.jam-description{color:#e0e5ed;flex:1}
+.jam-tags span{border:1px solid #526176;padding:.25rem .6rem;border-radius:99px;font:.7rem var(--mono,monospace);color:#d3dbe7}
+.jam-note{font-size:.8rem;color:#c5cedb}
+.jam-links{margin-top:auto}
+.jam-links a:hover,.jam-actions a:hover{border-color:#c7f36b;text-decoration:underline}
+.jam-showcase a:focus-visible{outline:3px solid #c7f36b;outline-offset:3px}
+@media(max-width:1000px){.jam-catalog{grid-template-columns:1fr}.jam-intro{margin-bottom:2rem}}

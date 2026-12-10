@@ -1,21 +1,17 @@
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
+import ProductShowcase from '../components/ProductShowcase'
 import PostCard from '../components/PostCard'
 import { getTechNotes } from '../lib/posts'
 
 const projects = [
   {
-    index: '01', status: 'OPEN SOURCE · PYPI', title: 'SpecJam',
-    description: 'Um meta-harness para transformar pedidos ambíguos em fluxos de engenharia duráveis, auditáveis e orientados por evidências.',
-    tags: ['Agent harness', 'Memory', 'Evaluation', 'Python'], href: 'https://github.com/nandoligeiro/SpecJam', cta: 'Explorar projeto', featured: true,
-  },
-  {
-    index: '02', status: 'OPEN SOURCE · KNOWLEDGE SYSTEM', title: 'Ligeiro Mindware',
+    index: '01', status: 'OPEN SOURCE · KNOWLEDGE SYSTEM', title: 'Ligeiro Mindware',
     description: 'Conhecimento técnico empacotado como capacidade: skills, referências e ferramentas reutilizáveis por agentes de IA.',
     tags: ['Agent skills', 'Knowledge', 'Evals'], href: 'https://github.com/nandoligeiro/ligeiro-mindware', cta: 'Ver no GitHub',
   },
   {
-    index: '03', status: 'ARCHITECTURE LAB', title: 'Fraud Detection Engine',
+    index: '02', status: 'ARCHITECTURE LAB', title: 'Fraud Detection Engine',
     description: 'Projeto de referência para detecção de transações em tempo real com arquitetura orientada a eventos, segurança e observabilidade.',
     tags: ['Java 21', 'Kafka', 'DDD', 'OpenTelemetry'], href: 'https://github.com/nandoligeiro/fraud-detection-engine', cta: 'Ler arquitetura',
   },
@@ -48,28 +44,11 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Fernando Costa — Software Architecture &amp; AI Engineering</title>
+        <title>Jam Engineering — Open-source tools by Fernando Costa</title>
         <meta name="description" content="Projetos, pesquisas e notas de Fernando Costa sobre arquitetura de software, agentes de IA e engenharia de sistemas." />
       </Helmet>
 
-      <section className="signal-hero">
-        <div className="hero-grid" aria-hidden="true" />
-        <div className="signal-copy">
-          <p className="kicker"><span>Independent engineering lab</span><span>São Paulo · Brazil</span></p>
-          <h1>Software architecture<br />for the <em>agentic age.</em></h1>
-          <p className="hero-lead">Sou Fernando Costa. Investigo como arquitetura, memória e avaliação tornam agentes de IA parceiros confiáveis na construção de software.</p>
-          <div className="hero-actions">
-            <a href="#work" className="button button-solid">Explorar trabalhos <span>↓</span></a>
-            <Link to="/tech-notes" className="button button-ghost">Ler notas</Link>
-            <a href="#talks" className="button button-ghost">Ver talks</a>
-          </div>
-        </div>
-        <div className="hero-orbit" aria-hidden="true">
-          <div className="orbit orbit-one" /><div className="orbit orbit-two" />
-          <div className="orbit-core"><span>HUMAN</span><strong>×</strong><span>AGENT</span></div>
-          <div className="orbit-label label-a">CONTEXT</div><div className="orbit-label label-b">JUDGMENT</div><div className="orbit-label label-c">SYSTEMS</div>
-        </div>
-      </section>
+      <ProductShowcase />
 
       <section className="ticker" aria-label="Áreas de atuação">
         <span>ARCHITECTURE</span><i>✦</i><span>AGENT SYSTEMS</span><i>✦</i><span>JAVA</span><i>✦</i><span>CLOUD</span><i>✦</i><span>ENGINEERING LEADERSHIP</span>
@@ -77,9 +56,9 @@ export default function Home() {
 
       <section className="editorial-section" id="work">
         <div className="section-heading">
-          <p className="section-number">01 / SELECTED WORK</p>
-          <h2>Ideias que viraram<br /><em>sistemas.</em></h2>
-          <p>Projetos públicos na interseção entre engenharia de software, conhecimento e agentes.</p>
+          <p className="section-number">01 / RESEARCH & LABS</p>
+          <h2>Além dos<br /><em>produtos.</em></h2>
+          <p>Projetos de referência e conhecimento aberto que complementam o ecossistema Jam.</p>
         </div>
         <div className="project-list">
           {projects.map(project => (
