@@ -9,9 +9,10 @@ export default function MainLayout() {
   return (
     <div className="site-shell">
       <header className="topbar">
-        <Link to="/" className="wordmark" onClick={() => setMenuOpen(false)}><span>FC</span><strong>Fernando Costa</strong></Link>
+        <Link to="/" className="wordmark" onClick={() => setMenuOpen(false)}><span>J/</span><strong>Jam Engineering</strong></Link>
         <nav className={menuOpen ? 'open' : ''} aria-label="Navegação principal">
-          <a href={home ? '#work' : '/#work'} onClick={() => setMenuOpen(false)}>Work</a>
+          <a href={home ? '#products' : '/#products'} onClick={() => setMenuOpen(false)}>Products</a>
+          <a href={home ? '#work' : '/#work'} onClick={() => setMenuOpen(false)}>Labs</a>
           <NavLink to="/tech-notes" onClick={() => setMenuOpen(false)}>Notes</NavLink>
           <a href={home ? '#thesis' : '/#thesis'} onClick={() => setMenuOpen(false)}>Thesis</a>
           <a href={home ? '#talks' : '/#talks'} onClick={() => setMenuOpen(false)}>Talks</a>
